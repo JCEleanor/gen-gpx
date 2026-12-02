@@ -3,20 +3,23 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>JSON to GPX Converter</title>
+    <title>YAMAP to GPX Converter</title>
     <link rel="stylesheet" href="index.css" />
   </head>
   <body>
     <div class="container">
-      <h1>JSON to GPX Converter</h1>
+      <h1>YAMAP to GPX Converter</h1>
 
-      <div
-        class="upload-area"
-        onclick="document.getElementById('fileInput').click()"
-      >
-        <div class="upload-text">📁 Click to select JSON file</div>
-        <div class="upload-hint">or drag and drop your file here</div>
-        <input type="file" id="fileInput" accept=".json" />
+      <div class="input-area">
+        <input
+          type="text"
+          id="yamapLink"
+          placeholder="Please paste a YAMAP activity link here"
+          class="link-input"
+        />
+        <div class="input-hint">
+          Example: https://yamap.com/activities/39755763
+        </div>
       </div>
 
       <div class="options">
